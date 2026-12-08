@@ -9,7 +9,7 @@ class NssProfileApp(AppConfig):
     class PretixPluginMeta:
         name = _("NSS Member Profile")
         author = "NSS"
-        version = "1.1.0"
+        version = "1.0.0"
         category = "CUSTOMIZATION"
         description = _(
             "Pulls the logged-in member's YM profile during checkout, "
@@ -19,7 +19,6 @@ class NssProfileApp(AppConfig):
 
     def ready(self):
         from . import signals  # NOQA
-        from . import umami  # NOQA  (Umami page-view tracking, global_html_head)
         from django.db.models.signals import post_save
         from pretix.base.models import Organizer
         post_save.connect(

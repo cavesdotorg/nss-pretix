@@ -1,6 +1,6 @@
-"""Unit tests for pretix_nss_profile.umami with django/pretix stubbed out.
+"""Unit tests for pretix_nss_analytics.umami with django/pretix stubbed out.
 
-Run: python3 pretix-plugin-nss-profile/tests/test_umami.py
+Run: python3 pretix-plugin-nss-analytics/tests/test_umami.py
 """
 import base64
 import hashlib
@@ -49,7 +49,7 @@ def _stub():
 
 
 _stub()
-from pretix_nss_profile import umami  # noqa: E402
+from pretix_nss_analytics import umami  # noqa: E402
 
 
 class Req:

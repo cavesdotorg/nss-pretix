@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pretix-plugin-nss-profile"
-version = "1.1.0"
+version = "1.0.0"
 description = "Captures NSS member profile info during checkout"
 requires-python = ">=3.11"
 dependencies = ["redis>=4"]
